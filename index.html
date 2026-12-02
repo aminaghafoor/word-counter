@@ -8,33 +8,28 @@
 
     <meta
       name="description"
-      content="Count words, characters, sentences and paragraphs instantly with this free online word counter. Import TXT, DOCX, PDF and PPTX files and analyse your text in your browser."
+      content="Explore ToolNest, a collection of free online tools for writing, text analysis, code formatting and everyday productivity. No account required."
     />
 
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#F8FAFC" />
 
     <!-- Open Graph metadata -->
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="ToolNest" />
     <meta
       property="og:title"
-      content="Free Online Word Counter - Word and Character Counter"
-    />
-    <meta
-      property="og:description"
-      content="Count words, characters, sentences and paragraphs. Import supported documents and analyse your text with a free online word counter."
+      content="ToolNest - Free Online Tools for Writing and Productivity"
     />
 
-    <!-- Twitter/X metadata -->
-    <meta name="twitter:card" content="summary" />
     <meta
-      name="twitter:title"
-      content="Free Online Word Counter - Word and Character Counter"
+      property="og:description"
+      content="Discover free online tools for text analysis, writing and code formatting with ToolNest."
     />
+
+    <meta name="twitter:title" content="ToolNest - Free Online Tools" />
+
     <meta
       name="twitter:description"
-      content="Count words, characters and more with a free online word counter and document text analyser."
+      content="Free online tools for writing, text analysis, code formatting and everyday productivity."
     />
 
     <!-- Apply saved theme before loading stylesheets -->
@@ -55,6 +50,7 @@
     ></script>
 
     <!-- Application JavaScript -->
+    <script src="js/mobile-menu.js" defer></script>
     <script src="js/counter.js" defer></script>
     <script src="js/file-reader.js" defer></script>
     <script src="js/main.js" defer></script>
@@ -86,13 +82,58 @@
             </svg>
           </span>
 
-          <span class="logo-text">Tool<span>Nest</span>
+          <span class="logo-text">Tool<span>Nest</span></span>
         </a>
 
-        <nav class="main-nav" aria-label="Main navigation">
-          <a href="#home" class="nav-link active">Home</a>
+        <!-- Mobile hamburger button -->
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+          <a href="index.html" class="nav-link">Home</a>
+
+          <div class="nav-dropdown">
+            <button
+              type="button"
+              class="nav-link nav-dropdown-toggle"
+              aria-haspopup="true"
+            >
+              Formatters
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+
+            <div class="nav-dropdown-menu">
+              <a href="json-formatter.html">JSON Formatter</a>
+              <a href="xml-formatter.html">XML Formatter</a>
+              <a href="html-formatter.html">HTML Formatter</a>
+              <a href="css-formatter.html">CSS Formatter</a>
+            </div>
+          </div>
+
+          <a href="blog.html" class="nav-link">Blog</a>
           <a href="about.html" class="nav-link">About</a>
           <a href="privacy.html" class="nav-link">Privacy</a>
+          <a href="contact.html" class="nav-link">Contact</a>
         </nav>
 
         <div class="header-actions">
@@ -104,7 +145,6 @@
             aria-pressed="false"
             title="Switch to dark theme"
           >
-            <!-- Moon icon: shown in light theme -->
             <svg
               class="theme-icon theme-icon-moon"
               viewBox="0 0 24 24"
@@ -118,7 +158,6 @@
               <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"></path>
             </svg>
 
-            <!-- Sun icon: shown in dark theme -->
             <svg
               class="theme-icon theme-icon-sun"
               viewBox="0 0 24 24"
@@ -149,25 +188,46 @@
     <main id="home">
       <!-- HERO SECTION -->
 
-      <section class="hero-section">
+      <!-- TOOLNEST INTRODUCTION -->
+
+      <section class="hero-section" id="home">
         <div class="container hero-container">
           <span class="hero-label">
             <span class="status-dot"></span>
-            Free Online Writing Tool
+            Free Online Tools for Everyone
           </span>
 
-          <h1>Free Online <span>Word Counter</span></h1>
+          <h1>
+            Your Everyday Toolkit for
+            <span>Smarter Work</span>
+          </h1>
 
           <p class="hero-description">
-            Count words, characters and analyse your text instantly. A simple
-            and reliable tool for students, writers and creators.
+            Welcome to ToolNest, your collection of free and easy-to-use online
+            tools. From analysing text to formatting code, find simple solutions
+            that help you work smarter, save time and get things done.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#formatting-tools" class="hero-button primary-button">
+              Explore Tools
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+
+            <a href="#word-counter" class="hero-button secondary-button">
+              Word Counter
+            </a>
+          </div>
+
+          <p class="hero-note">
+            Free to use · No account required · Simple and convenient
           </p>
         </div>
       </section>
 
       <!-- WORD COUNTER SECTION -->
 
-      <section class="counter-section">
+      <section class="counter-section" id="word-counter">
         <div class="container">
           <div class="counter-wrapper">
             <!-- EDITOR CARD -->
@@ -459,87 +519,79 @@
           <div class="formatting-grid">
             <!-- JSON FORMATTER -->
 
-            
-<!-- JSON FORMATTER -->
+            <!-- JSON FORMATTER -->
 
-<article class="formatting-card">
-  <div class="formatting-card-header">
-    <span class="formatting-icon" aria-hidden="true">
-      <svg
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.8"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      >
-        <path
-          d="M8 4H6a2 2 0 0 0-2 2v3a3 3 0 0 1-3 3 3 3 0 0 1 3 3v3a2 2 0 0 0 2 2h2"
-        />
-        <path
-          d="M16 4h2a2 2 0 0 1 2 2v3a3 3 0 0 0 3 3 3 3 0 0 0-3 3v3a2 2 0 0 1-2 2h-2"
-        />
-        <path d="M10 9h4M10 12h4M10 15h4" />
-      </svg>
-    </span>
+            <article class="formatting-card">
+              <div class="formatting-card-header">
+                <span class="formatting-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M8 4H6a2 2 0 0 0-2 2v3a3 3 0 0 1-3 3 3 3 0 0 1 3 3v3a2 2 0 0 0 2 2h2"
+                    />
+                    <path
+                      d="M16 4h2a2 2 0 0 1 2 2v3a3 3 0 0 0 3 3 3 3 0 0 0-3 3v3a2 2 0 0 1-2 2h-2"
+                    />
+                    <path d="M10 9h4M10 12h4M10 15h4" />
+                  </svg>
+                </span>
 
-    <span class="tool-status status-available">
-      Available
-    </span>
-  </div>
+                <span class="tool-status status-available"> Available </span>
+              </div>
 
-  <h3>JSON Formatter &amp; Validator</h3>
+              <h3>JSON Formatter &amp; Validator</h3>
 
-  <p>
-    Format JSON data, validate its syntax, minify content and download
-    organized JSON files with ease.
-  </p>
+              <p>
+                Format JSON data, validate its syntax, minify content and
+                download organized JSON files with ease.
+              </p>
 
-  <a href="json-formatter.html" class="tool-card-action">
-    Open Tool
-    <span aria-hidden="true">&rarr;</span>
-  </a>
-</article>
+              <a href="json-formatter.html" class="tool-card-action">
+                Open Tool
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
 
+            <!-- XML FORMATTER -->
 
-           
-<!-- XML FORMATTER -->
+            <article class="formatting-card">
+              <div class="formatting-card-header">
+                <span class="formatting-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m8 8-4 4 4 4" />
+                    <path d="m16 8 4 4-4 4" />
+                    <path d="m14 5-4 14" />
+                  </svg>
+                </span>
 
-<article class="formatting-card">
-  <div class="formatting-card-header">
-    <span class="formatting-icon" aria-hidden="true">
-      <svg
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.8"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      >
-        <path d="m8 8-4 4 4 4" />
-        <path d="m16 8 4 4-4 4" />
-        <path d="m14 5-4 14" />
-      </svg>
-    </span>
+                <span class="tool-status status-available"> Available </span>
+              </div>
 
-    <span class="tool-status status-available">
-      Available
-    </span>
-  </div>
+              <h3>XML Formatter</h3>
 
-  <h3>XML Formatter</h3>
+              <p>
+                Format, validate and minify XML documents with readable
+                indentation and a cleaner structure.
+              </p>
 
-  <p>
-    Format, validate and minify XML documents with readable indentation
-    and a cleaner structure.
-  </p>
-
-  <a href="xml-formatter.html" class="tool-card-action">
-    Open Tool
-    <span aria-hidden="true">&rarr;</span>
-  </a>
-</article>
-
+              <a href="xml-formatter.html" class="tool-card-action">
+                Open Tool
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
 
             <!-- HTML FORMATTER -->
 
@@ -566,50 +618,50 @@
               <h3>HTML Formatter</h3>
 
               <p>
-  Format, validate and minify HTML code with customizable
-  indentation. Organize your markup and download clean HTML files.
-</p>
-            <a href="html-formatter.html" class="tool-card-action">
-    Open Tool
-    <span aria-hidden="true">&rarr;</span>
-  </a>
+                Format, validate and minify HTML code with customizable
+                indentation. Organize your markup and download clean HTML files.
+              </p>
+              <a href="html-formatter.html" class="tool-card-action">
+                Open Tool
+                <span aria-hidden="true">&rarr;</span>
+              </a>
             </article>
 
             <!-- CSS FORMATTER -->
 
-<article class="formatting-card">
-  <div class="formatting-card-header">
-    <span class="formatting-icon" aria-hidden="true">
-      <svg
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="1.8"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      >
-        <path d="m8 5-5 7 5 7" />
-        <path d="m16 5 5 7-5 7" />
-        <path d="m14 3-4 18" />
-      </svg>
-    </span>
+            <article class="formatting-card">
+              <div class="formatting-card-header">
+                <span class="formatting-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m8 5-5 7 5 7" />
+                    <path d="m16 5 5 7-5 7" />
+                    <path d="m14 3-4 18" />
+                  </svg>
+                </span>
 
-    <span class="tool-status status-available">Available</span>
-  </div>
+                <span class="tool-status status-available">Available</span>
+              </div>
 
-  <h3>CSS Formatter</h3>
+              <h3>CSS Formatter</h3>
 
-  <p>
-    Format, validate and minify CSS code with customizable
-    indentation. Improve stylesheet readability and download
-    clean CSS files.
-  </p>
+              <p>
+                Format, validate and minify CSS code with customizable
+                indentation. Improve stylesheet readability and download clean
+                CSS files.
+              </p>
 
-  <a href="css-formatter.html" class="tool-card-action">
-    Open Tool
-    <span aria-hidden="true">&rarr;</span>
-  </a>
-</article>
+              <a href="css-formatter.html" class="tool-card-action">
+                Open Tool
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
           </div>
         </div>
       </section>
@@ -706,7 +758,7 @@
       <div class="container">
         <div class="footer-main">
           <div class="footer-brand">
-            <a href="index.html" class="logo">
+            <a href="index.html" class="logo" aria-label="ToolNest Home">
               <span class="logo-icon">
                 <svg
                   viewBox="0 0 24 24"
@@ -725,31 +777,43 @@
                 </svg>
               </span>
 
-              <span class="logo-text">Tool<span>Nest</span>
+              <span class="logo-text">Tool<span>Nest</span></span>
             </a>
 
             <p>
-              A simple and convenient online tool for understanding your text.
+              Simple, free and convenient online tools to make everyday tasks
+              easier. Work smarter with ToolNest.
             </p>
           </div>
 
           <div class="footer-links">
             <h3>Quick Links</h3>
 
-            <a href="#home">Home</a>
-            <a href="about.html">About</a>
-            <a href="privacy.html">Privacy Policy</a>
-            <a href="json-formatter.html">JSON Formatter</a>
-             <a href="xml-formatter.html">XML Formatter</a>
-            <a href="html-formatter.html">HTML Formatter</a>
-            <a href="css-formatter.html">CSS Formatter</a>
+            <div class="footer-links-grid">
+              <a href="index.html#home">Home</a>
+              <a href="blog.html">Blog</a>
+              <a href="about.html">About</a>
+              <a href="privacy.html">Privacy Policy</a>
+              <a href="contact.html">Contact</a>
+            </div>
+          </div>
+
+          <div class="footer-links footer-tools">
+            <h3>Our Tools</h3>
+
+            <div class="footer-links-grid">
+              <a href="json-formatter.html">JSON Formatter</a>
+              <a href="xml-formatter.html">XML Formatter</a>
+              <a href="html-formatter.html">HTML Formatter</a>
+              <a href="css-formatter.html">CSS Formatter</a>
+            </div>
           </div>
         </div>
 
         <div class="footer-bottom">
           <p>
             &copy; <span id="current-year">2026</span>
-           ToolNest. All rights reserved.
+            ToolNest. All rights reserved.
           </p>
 
           <span>Made for better writing.</span>

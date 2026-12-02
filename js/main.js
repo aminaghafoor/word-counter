@@ -437,6 +437,15 @@ document.addEventListener("DOMContentLoaded", () => {
     goalProgressContainer.hidden = false;
 
     updateGoalProgress(window.WordCounter.analyzeText(textEditor.value).words);
+
+    // Scroll to the typing box.
+    textEditor.scrollIntoView({
+      behavior: "smooth",
+      block: "center",
+    });
+
+    // Automatically focus the typing box.
+    textEditor.focus({ preventScroll: true });
   });
 
   goalInput.addEventListener("input", () => {

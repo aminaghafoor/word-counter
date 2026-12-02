@@ -107,10 +107,55 @@
           <span class="logo-text">Tool<span>Nest</span></span>
         </a>
 
-        <nav class="main-nav" aria-label="Main navigation">
-          <a href="index.html#home" class="nav-link">Home</a>
+        <!-- Mobile hamburger button -->
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+          <a href="index.html" class="nav-link">Home</a>
+
+          <div class="nav-dropdown">
+            <button
+              type="button"
+              class="nav-link nav-dropdown-toggle"
+              aria-haspopup="true"
+            >
+              Formatters
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+
+            <div class="nav-dropdown-menu">
+              <a href="json-formatter.html">JSON Formatter</a>
+              <a href="xml-formatter.html">XML Formatter</a>
+              <a href="html-formatter.html">HTML Formatter</a>
+              <a href="css-formatter.html">CSS Formatter</a>
+            </div>
+          </div>
+
+          <a href="blog.html" class="nav-link">Blog</a>
           <a href="about.html" class="nav-link">About</a>
           <a href="privacy.html" class="nav-link">Privacy</a>
+          <a href="contact.html" class="nav-link">Contact</a>
         </nav>
 
         <div class="header-actions">
@@ -118,9 +163,9 @@
             type="button"
             class="theme-toggle"
             id="theme-toggle"
-            aria-label="Switch theme"
+            aria-label="Switch to dark theme"
             aria-pressed="false"
-            title="Switch theme"
+            title="Switch to dark theme"
           >
             <svg
               class="theme-icon theme-icon-moon"
@@ -132,7 +177,7 @@
               stroke-linejoin="round"
               aria-hidden="true"
             >
-              <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z" />
+              <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"></path>
             </svg>
 
             <svg
@@ -145,13 +190,15 @@
               stroke-linejoin="round"
               aria-hidden="true"
             >
-              <circle cx="12" cy="12" r="4" />
-              <path d="M12 2v2M12 20v2" />
-              <path d="m4.93 4.93 1.42 1.42" />
-              <path d="m17.65 17.65 1.42 1.42" />
-              <path d="M2 12h2M20 12h2" />
-              <path d="m6.35 17.65-1.42 1.42" />
-              <path d="m19.07 4.93-1.42 1.42" />
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2"></path>
+              <path d="M12 20v2"></path>
+              <path d="m4.93 4.93 1.42 1.42"></path>
+              <path d="m17.65 17.65 1.42 1.42"></path>
+              <path d="M2 12h2"></path>
+              <path d="M20 12h2"></path>
+              <path d="m6.35 17.65-1.42 1.42"></path>
+              <path d="m19.07 4.93-1.42 1.42"></path>
             </svg>
           </button>
         </div>
@@ -324,7 +371,7 @@
       <div class="container">
         <div class="footer-main">
           <div class="footer-brand">
-            <a href="index.html" class="logo">
+            <a href="index.html" class="logo" aria-label="ToolNest Home">
               <span class="logo-icon">
                 <svg
                   viewBox="0 0 24 24"
@@ -346,19 +393,33 @@
               <span class="logo-text">Tool<span>Nest</span></span>
             </a>
 
-            <p>Your collection of simple and useful online tools.</p>
+            <p>
+              Simple, free and convenient online tools to make everyday tasks
+              easier. Work smarter with ToolNest.
+            </p>
           </div>
 
           <div class="footer-links">
             <h3>Quick Links</h3>
 
-            <a href="index.html#home">Home</a>
-            <a href="about.html">About</a>
-            <a href="privacy.html">Privacy Policy</a>
-            <a href="json-formatter.html">JSON Formatter</a>
-            <a href="xml-formatter.html">XML Formatter</a>
-            <a href="html-formatter.html">HTML Formatter</a>
-            <a href="css-formatter.html">CSS Formatter</a>
+            <div class="footer-links-grid">
+              <a href="index.html#home">Home</a>
+              <a href="blog.html">Blog</a>
+              <a href="about.html">About</a>
+              <a href="privacy.html">Privacy Policy</a>
+              <a href="contact.html">Contact</a>
+            </div>
+          </div>
+
+          <div class="footer-links footer-tools">
+            <h3>Our Tools</h3>
+
+            <div class="footer-links-grid">
+              <a href="json-formatter.html">JSON Formatter</a>
+              <a href="xml-formatter.html">XML Formatter</a>
+              <a href="html-formatter.html">HTML Formatter</a>
+              <a href="css-formatter.html">CSS Formatter</a>
+            </div>
           </div>
         </div>
 
@@ -374,5 +435,6 @@
     </footer>
     <!-- JavaScript -->
     <script src="js/json-formatter.js"></script>
+    <script src="js/mobile-menu.js" defer></script>
   </body>
 </html>
