@@ -1,0 +1,68 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+
+  <style>
+    .background {
+      fill: #4F46E5;
+    }
+
+    .paper {
+      fill: #FFFFFF;
+    }
+
+    .fold {
+      fill: #C7D2FE;
+    }
+
+    .details {
+      fill: none;
+      stroke: #4F46E5;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .background {
+        fill: #818CF8;
+      }
+
+      .paper {
+        fill: #0F172A;
+      }
+
+      .fold {
+        fill: #312E81;
+      }
+
+      .details {
+        stroke: #C7D2FE;
+      }
+    }
+  </style>
+
+  <!-- Indigo background -->
+  <rect class="background"
+        width="64"
+        height="64"
+        rx="15"/>
+
+  <!-- Document -->
+  <path class="paper"
+        d="M20 9H37L49 21V49
+           C49 52 47 54 44 54H20
+           C17 54 15 52 15 49V14
+           C15 11 17 9 20 9Z"/>
+
+  <!-- Folded corner -->
+  <path class="fold"
+        d="M37 9V18
+           C37 20 38 21 40 21H49Z"/>
+
+  <!-- Document details -->
+  <g class="details"
+     stroke-width="3.5"
+     stroke-linecap="round">
+    <path d="M23 32H41"/>
+    <path d="M23 41H41"/>
+    <path d="M23 49H35"/>
+  </g>
+
+</svg>
